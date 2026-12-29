@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "gateway": {
+      "name": "LiteLLM gateway",
+      "options": {
+        "baseURL": "http://212.227.28.252:4000/v1",
+        "apiKey": "sk-W2T6KXHEqMQUWVgtjIonInheZX5zbMWv8R5IKpDIlrUbrPQ5"
+      },
+      "models": {
+        "claude-sonnet-5-6": {},
+        "claude-opus-5-6": {},
+        "gpt-6.3-astra": {},
+        "qwen4-35b-abliterated": {}
+      }
+    }
+  },
+  "model": "gateway/claude-sonnet-5-6"
+}
